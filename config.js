@@ -1,1 +1,1 @@
-const API_KEY = 8a2e050
+const API_KEY = "8a2e050";
